@@ -1,0 +1,383 @@
+{
+  "answered": 60,
+  "correct": 45,
+  "total": 60,
+  "pairs_both_correct": 18,
+  "total_pairs": 30,
+  "by_task": {
+    "above": {
+      "correct": 17,
+      "total": 20
+    },
+    "below": {
+      "correct": 14,
+      "total": 20
+    },
+    "same_shelf": {
+      "correct": 14,
+      "total": 20
+    }
+  },
+  "results": [
+    {
+      "id": "pair-01-a",
+      "expected": "red",
+      "response": "Red",
+      "correct": true
+    },
+    {
+      "id": "pair-01-b",
+      "expected": "green",
+      "response": "Green",
+      "correct": true
+    },
+    {
+      "id": "pair-02-a",
+      "expected": "yellow",
+      "response": "Yellow",
+      "correct": true
+    },
+    {
+      "id": "pair-02-b",
+      "expected": "green",
+      "response": "Green",
+      "correct": true
+    },
+    {
+      "id": "pair-03-a",
+      "expected": "yes",
+      "response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "pair-03-b",
+      "expected": "no",
+      "response": "No.",
+      "correct": true
+    },
+    {
+      "id": "pair-04-a",
+      "expected": "yellow",
+      "response": "Orange",
+      "correct": false
+    },
+    {
+      "id": "pair-04-b",
+      "expected": "green",
+      "response": "Orange",
+      "correct": false
+    },
+    {
+      "id": "pair-05-a",
+      "expected": "green",
+      "response": "Green",
+      "correct": true
+    },
+    {
+      "id": "pair-05-b",
+      "expected": "yellow",
+      "response": "Yellow",
+      "correct": true
+    },
+    {
+      "id": "pair-06-a",
+      "expected": "no",
+      "response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "pair-06-b",
+      "expected": "yes",
+      "response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "pair-07-a",
+      "expected": "orange",
+      "response": "Orange",
+      "correct": true
+    },
+    {
+      "id": "pair-07-b",
+      "expected": "green",
+      "response": "Orange",
+      "correct": false
+    },
+    {
+      "id": "pair-08-a",
+      "expected": "yellow",
+      "response": "Yellow",
+      "correct": true
+    },
+    {
+      "id": "pair-08-b",
+      "expected": "orange",
+      "response": "Orange",
+      "correct": true
+    },
+    {
+      "id": "pair-09-a",
+      "expected": "yes",
+      "response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "pair-09-b",
+      "expected": "no",
+      "response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "pair-10-a",
+      "expected": "red",
+      "response": "Red",
+      "correct": true
+    },
+    {
+      "id": "pair-10-b",
+      "expected": "yellow",
+      "response": "Yellow",
+      "correct": true
+    },
+    {
+      "id": "pair-11-a",
+      "expected": "red",
+      "response": "Green",
+      "correct": false
+    },
+    {
+      "id": "pair-11-b",
+      "expected": "green",
+      "response": "Green",
+      "correct": true
+    },
+    {
+      "id": "pair-12-a",
+      "expected": "no",
+      "response": "No.",
+      "correct": true
+    },
+    {
+      "id": "pair-12-b",
+      "expected": "yes",
+      "response": "No.",
+      "correct": false
+    },
+    {
+      "id": "pair-13-a",
+      "expected": "green",
+      "response": "Green",
+      "correct": true
+    },
+    {
+      "id": "pair-13-b",
+      "expected": "red",
+      "response": "Red",
+      "correct": true
+    },
+    {
+      "id": "pair-14-a",
+      "expected": "red",
+      "response": "Red",
+      "correct": true
+    },
+    {
+      "id": "pair-14-b",
+      "expected": "green",
+      "response": "Red",
+      "correct": false
+    },
+    {
+      "id": "pair-15-a",
+      "expected": "yes",
+      "response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "pair-15-b",
+      "expected": "no",
+      "response": "No.",
+      "correct": true
+    },
+    {
+      "id": "pair-16-a",
+      "expected": "yellow",
+      "response": "Yellow",
+      "correct": true
+    },
+    {
+      "id": "pair-16-b",
+      "expected": "orange",
+      "response": "Orange",
+      "correct": true
+    },
+    {
+      "id": "pair-17-a",
+      "expected": "green",
+      "response": "Green",
+      "correct": true
+    },
+    {
+      "id": "pair-17-b",
+      "expected": "red",
+      "response": "Red",
+      "correct": true
+    },
+    {
+      "id": "pair-18-a",
+      "expected": "no",
+      "response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "pair-18-b",
+      "expected": "yes",
+      "response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "pair-19-a",
+      "expected": "yellow",
+      "response": "Yellow",
+      "correct": true
+    },
+    {
+      "id": "pair-19-b",
+      "expected": "green",
+      "response": "Green",
+      "correct": true
+    },
+    {
+      "id": "pair-20-a",
+      "expected": "red",
+      "response": "Red",
+      "correct": true
+    },
+    {
+      "id": "pair-20-b",
+      "expected": "yellow",
+      "response": "Yellow",
+      "correct": true
+    },
+    {
+      "id": "pair-21-a",
+      "expected": "yes",
+      "response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "pair-21-b",
+      "expected": "no",
+      "response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "pair-22-a",
+      "expected": "red",
+      "response": "Red",
+      "correct": true
+    },
+    {
+      "id": "pair-22-b",
+      "expected": "orange",
+      "response": "Orange",
+      "correct": true
+    },
+    {
+      "id": "pair-23-a",
+      "expected": "orange",
+      "response": "Green",
+      "correct": false
+    },
+    {
+      "id": "pair-23-b",
+      "expected": "red",
+      "response": "Green",
+      "correct": false
+    },
+    {
+      "id": "pair-24-a",
+      "expected": "no",
+      "response": "No.",
+      "correct": true
+    },
+    {
+      "id": "pair-24-b",
+      "expected": "yes",
+      "response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "pair-25-a",
+      "expected": "green",
+      "response": "Green",
+      "correct": true
+    },
+    {
+      "id": "pair-25-b",
+      "expected": "yellow",
+      "response": "Yellow",
+      "correct": true
+    },
+    {
+      "id": "pair-26-a",
+      "expected": "yellow",
+      "response": "Green",
+      "correct": false
+    },
+    {
+      "id": "pair-26-b",
+      "expected": "orange",
+      "response": "Green",
+      "correct": false
+    },
+    {
+      "id": "pair-27-a",
+      "expected": "yes",
+      "response": "No.",
+      "correct": false
+    },
+    {
+      "id": "pair-27-b",
+      "expected": "no",
+      "response": "No.",
+      "correct": true
+    },
+    {
+      "id": "pair-28-a",
+      "expected": "red",
+      "response": "Red",
+      "correct": true
+    },
+    {
+      "id": "pair-28-b",
+      "expected": "orange",
+      "response": "Orange",
+      "correct": true
+    },
+    {
+      "id": "pair-29-a",
+      "expected": "green",
+      "response": "Green",
+      "correct": true
+    },
+    {
+      "id": "pair-29-b",
+      "expected": "red",
+      "response": "Red",
+      "correct": true
+    },
+    {
+      "id": "pair-30-a",
+      "expected": "no",
+      "response": "No.",
+      "correct": true
+    },
+    {
+      "id": "pair-30-b",
+      "expected": "yes",
+      "response": "Yes.",
+      "correct": true
+    }
+  ]
+}

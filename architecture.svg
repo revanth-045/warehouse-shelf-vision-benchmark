@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 690" role="img" aria-labelledby="title desc">
+<title id="title">Warehouse Shelf Vision Benchmark architecture</title><desc id="desc">Seeded layouts generate scenes, questions and independent answer keys. A vision model receives images and questions. The scorer compares model responses with the answer key and exports results.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#64748b"/></marker></defs>
+<rect width="1120" height="690" fill="#f8fafc"/>
+<text x="46" y="58" font-family="system-ui, sans-serif" font-size="34" fill="#0f172a" font-weight="700">Warehouse Shelf Vision Benchmark</text>
+<text x="47" y="88" font-family="system-ui, sans-serif" font-size="18" fill="#334155" font-weight="400">Innodata AI Hackathon · Visual Task Factory</text>
+<rect x="46" y="139" width="270" height="103" rx="14" fill="#fff" stroke="#cbd5e1"/>
+<text x="65" y="170" font-family="system-ui, sans-serif" font-size="19" fill="#0f172a" font-weight="650">Seeded shelf layouts</text>
+<text x="65" y="197" font-family="system-ui, sans-serif" font-size="16" fill="#334155" font-weight="400">Bin positions, colors and tags</text>
+<text x="65" y="220" font-family="system-ui, sans-serif" font-size="16" fill="#334155" font-weight="400">Paired visual changes</text>
+<rect x="380" y="139" width="292" height="103" rx="14" fill="#fff" stroke="#cbd5e1"/>
+<text x="399" y="170" font-family="system-ui, sans-serif" font-size="19" fill="#0f172a" font-weight="650">Scene &amp; question generator</text>
+<text x="399" y="197" font-family="system-ui, sans-serif" font-size="16" fill="#334155" font-weight="400">Python + Pillow</text>
+<text x="399" y="220" font-family="system-ui, sans-serif" font-size="16" fill="#334155" font-weight="400">Repeatable PNG and JSONL output</text>
+<rect x="756" y="125" width="318" height="103" rx="14" fill="#eff6ff" stroke="#93c5fd"/>
+<text x="775" y="156" font-family="system-ui, sans-serif" font-size="19" fill="#0f172a" font-weight="650">Model inputs</text>
+<text x="775" y="183" font-family="system-ui, sans-serif" font-size="16" fill="#334155" font-weight="400">Shelf image and question</text>
+<text x="775" y="206" font-family="system-ui, sans-serif" font-size="16" fill="#334155" font-weight="400">The answer key stays local</text>
+<rect x="756" y="265" width="318" height="103" rx="14" fill="#eff6ff" stroke="#93c5fd"/>
+<text x="775" y="296" font-family="system-ui, sans-serif" font-size="19" fill="#0f172a" font-weight="650">Vision model</text>
+<text x="775" y="323" font-family="system-ui, sans-serif" font-size="16" fill="#334155" font-weight="400">Returns one answer per test case</text>
+<text x="775" y="346" font-family="system-ui, sans-serif" font-size="16" fill="#334155" font-weight="400">Raw responses are saved</text>
+<rect x="380" y="265" width="292" height="103" rx="14" fill="#ecfdf5" stroke="#6ee7b7"/>
+<text x="399" y="296" font-family="system-ui, sans-serif" font-size="19" fill="#0f172a" font-weight="650">Verified answer key</text>
+<text x="399" y="323" font-family="system-ui, sans-serif" font-size="16" fill="#334155" font-weight="400">Computed from shelf layouts</text>
+<text x="399" y="346" font-family="system-ui, sans-serif" font-size="16" fill="#334155" font-weight="400">Expected answer and pair ID</text>
+<rect x="570" y="426" width="300" height="103" rx="14" fill="#f5f3ff" stroke="#c4b5fd"/>
+<text x="589" y="457" font-family="system-ui, sans-serif" font-size="19" fill="#0f172a" font-weight="650">Scorer</text>
+<text x="589" y="484" font-family="system-ui, sans-serif" font-size="16" fill="#334155" font-weight="400">Normalize answers and compare</text>
+<text x="589" y="507" font-family="system-ui, sans-serif" font-size="16" fill="#334155" font-weight="400">Check both answers in each pair</text>
+<rect x="570" y="567" width="504" height="92" rx="14" fill="#fff" stroke="#cbd5e1"/>
+<text x="589" y="598" font-family="system-ui, sans-serif" font-size="19" fill="#0f172a" font-weight="650">Submission artifacts</text>
+<text x="589" y="625" font-family="system-ui, sans-serif" font-size="16" fill="#334155" font-weight="400">Results CSV · Markdown summary · Example failures</text>
+<text x="589" y="648" font-family="system-ui, sans-serif" font-size="16" fill="#334155" font-weight="400">Accuracy overall, by question type, and by pair</text>
+<path d="M316 190H377" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M672 190H753" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M526 242V262" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M915 228V262" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M526 368V398H645V423" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M915 368V398H795V423" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M720 529V564" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+</svg>

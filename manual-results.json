@@ -1,0 +1,27 @@
+{
+  "answered": 2,
+  "correct": 2,
+  "total": 2,
+  "pairs_both_correct": 1,
+  "total_pairs": 1,
+  "by_task": {
+    "above": {
+      "correct": 2,
+      "total": 2
+    }
+  },
+  "results": [
+    {
+      "id": "shelf-01",
+      "expected": "yellow",
+      "response": "yellow",
+      "correct": true
+    },
+    {
+      "id": "shelf-02",
+      "expected": "orange",
+      "response": "orange",
+      "correct": true
+    }
+  ]
+}

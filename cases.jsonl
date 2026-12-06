@@ -1,0 +1,2 @@
+{"id": "shelf-01", "pair_id": "above-blue-01", "image": "images/shelf-01.png", "question": "What color is the bin directly above the blue bin? Answer with one color word.", "expected": "yellow", "layout": [["red", "red", "yellow"], ["green", "green", "blue"], ["red", "orange", "red"]]}
+{"id": "shelf-02", "pair_id": "above-blue-01", "image": "images/shelf-02.png", "question": "What color is the bin directly above the blue bin? Answer with one color word.", "expected": "orange", "layout": [["red", "red", "orange"], ["green", "green", "blue"], ["red", "orange", "red"]]}
